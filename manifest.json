@@ -1,0 +1,68 @@
+{
+  "identifier": "com.nexion.official.snippets",
+  "name": "Snippets",
+  "version": "1.0.0",
+  "description": "Code snippets manager with language tagging, fuzzy search, usage tracking and clipboard copy.",
+  "author": "Nexion",
+  "main": "main.js",
+  "icon": "icon.png",
+  "activationEvents": [
+    "onStartup"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "snippets.show",
+        "title": "Snippets: Show Panel"
+      },
+      {
+        "id": "snippets.add",
+        "title": "Snippets: New Snippet"
+      },
+      {
+        "id": "snippets.insert",
+        "title": "Snippets: Insert Snippet (copy to clipboard)"
+      },
+      {
+        "id": "snippets.search",
+        "title": "Snippets: Search"
+      },
+      {
+        "id": "snippets.edit",
+        "title": "Snippets: Edit Snippet"
+      },
+      {
+        "id": "snippets.delete",
+        "title": "Snippets: Delete Snippet"
+      },
+      {
+        "id": "snippets.clear",
+        "title": "Snippets: Clear All"
+      }
+    ],
+    "sidebarPanels": [
+      {
+        "id": "snippets.panel",
+        "title": "Snippets",
+        "icon": "chevron.left.forwardslash.chevron.right"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "snippets.insert",
+        "key": "cmd+shift+s"
+      },
+      {
+        "command": "snippets.add",
+        "key": "cmd+shift+n"
+      },
+      {
+        "command": "snippets.search",
+        "key": "cmd+shift+f"
+      }
+    ]
+  },
+  "permissions": [
+    "process.spawn"
+  ]
+}
